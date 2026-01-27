@@ -1,20 +1,20 @@
 export const questions = [
   {
-    question: "Hogyan kezded a napot?",
-    answers: [
-      { text: "Reggeli torna", points: { Tiszi: 3, Levente: 1, Pisti: 2 } },
-      { text: "5x Szundi gomb", points: { Anna: 3, David: 3, Laura: 2,  } },
-      { text: "Ne szoljon hozzám senki", points: { Anna: 2, Laura: 2, Kleo: 2 } },
-      { text: "Megtervezem a napom", points: { Bogi: 2 } }
-    ]
-  },
-  {
     question: "A pontosságról azt gondolom, hogy...",
     answers: [
       { text: "Az idő relatív", points: { Tiszi: 3, Levente: 3, Anna: 1, Laura: 1, David: 1 } },
       { text: "Szigorúan betartom", points: { Bogi: 3, Laura: 1, Kleo: 2 } },
       { text: "Javaslatként kezelem", points: { Anna: 3, } },
       { text: "Túl van értékelve", points: { Levente: 3, Anna: 2, Tiszi: 2 } }
+    ]
+  },
+  {
+    question: "Hogyan kezded a napot?",
+    answers: [
+      { text: "Reggeli torna", points: { Tiszi: 3, Levente: 1, Pisti: 2 } },
+      { text: "5x Szundi gomb", points: { Anna: 3, David: 3, Laura: 2,  } },
+      { text: "Ne szoljon hozzám senki", points: { Anna: 2, Laura: 2, Kleo: 2 } },
+      { text: "Megtervezem a napom", points: { Bogi: 2 } }
     ]
   },
   { // pontok???
@@ -85,10 +85,10 @@ export const questions = [
     //10 OPCIOK
     question: "Keresési előzményeim...",
     answers: [
-      { text: "Mennyi koffein halálos?  ", points: {  } },
-      { text: "", points: {  } },
-      { text: "Hogyan aludj 8 órát 3 óra alatt? ", points: {  } },
-      { text: "", points: {  } }
+      { text: "Mennyi koffein halálos?, Do I have impostor syndrom?,  Why is Iphone better", points: { Levente: 3, } },
+      { text: "Gameplay videok, Mi az élet értelme?, ", points: { David: 3 } },
+      { text: "Hogyan aludj 8 órát 3 óra alatt?, Taylor Swift hate page, Heated Rivalry edits ", points: { Laura: 3, Anna: 2 } },
+      { text: "Hogyan éld túl a vizsgaidőszakot?, ", points: { Bogi: 3 } }
     ]
   },
   {
@@ -141,10 +141,10 @@ export const questions = [
     //16
     question: "Szerinted ki a legkarizmatikusabb diktátor, és miért?",
     answers: [
-      { text: "Putyin, mert jól lovagol", points: {  } },
-      { text: "Orbán Viktor, mert végre értem mit jelent a 'balsors' a himnuszból", points: {  } },
-      { text: "Donald Trump, mert mindig tulszárnyalja a legvadabb elképzeléseimet is", points: {  } },
-      { text: "Kim Jong Un, mert jó a haja", points: {  } }
+      { text: "Putyin, mert jól lovagol", points: { Anna: 2 } },
+      { text: "Orbán Viktor, mert végre értem mit jelent a 'balsors' a himnuszból", points: { Tiszi: 2 } },
+      { text: "Donald Trump, mert mindig tulszárnyalja a legvadabb elképzeléseimet is", points: { Laura: 3, Levente: 2, Tiszi: 3, Sami: 2 } },
+      { text: "Kim Jong Un, mert jó a haja", points: { David: 2, Anna: 2 } }
     ]
   },
   { //17
@@ -157,21 +157,21 @@ export const questions = [
     ]
   },
   { //18
-    question: "Melyik hírességgel találkoznál, ha megtehetnéd?",
+    question: "Melyik hírességgel találkoznál szivesen, ha megtehetnéd?",
     answers: [
-      { text: "Madonna", points: {  } },
-      { text: "Arnold Swartzenegger", points: {  } },
-      { text: "Jézus", points: {  } },
-      { text: "Petőfi", points: {  } }
+      { text: "Madonna", points: { Laura: 3, Anna: 3, Levente: 2 } },
+      { text: "Arnold Swartzenegger", points: { Pisti: 5, David: 2 } },
+      { text: "Jézus", points: { Tiszi: 3, Pisti: 2, Bogi: 3 } },
+      { text: "Petőfi", points: { Laura: 5 } }
     ]
   },
   { //19
     question: "Legnagyobb félelmem:",
     answers: [
-      { text: "", points: {  } },
-      { text: "", points: {  } },
-      { text: "", points: {  } },
-      { text: "", points: {  } }
+      { text: "Hogy titokban hülyének gondolnak az emberek", points: { Laura: 5, Levente: 3 } },
+      { text: "Hogy titokban utálnak", points: { Bogi: 5, David: 2 } },
+      { text: "Az anyám", points: { Levente: 1 } },
+      { text: "Hogy nyilvánosan kiröhögnek", points: { Anna: 3, David: 2 } }
     ]
   },
   { //20
